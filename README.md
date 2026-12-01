@@ -2,7 +2,7 @@
 
 一个免费的 Windows 游戏辅助工具集，包含**桌面注入器**（Win32 + DirectX 11 + Dear ImGui）与**游戏内覆盖层 DLL**（MinHook 挂钩 D3D11 Present，注入 Dear ImGui 界面）两部分。
 
-**GitHub 仓库：** https://github.com/Yaushingliu/NoHeartburn
+
 
 > **本工具免费使用，如遇收费请退款。**
 
