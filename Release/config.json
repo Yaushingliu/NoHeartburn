@@ -1,0 +1,100 @@
+{
+  "favoriteListHeight": 326.0,
+  "hotkeyHold": {
+    "Clipping": false,
+    "Fly": true,
+    "Full Strafe": false,
+    "Invisibility": false,
+    "Lock Height": false,
+    "No Fog": false,
+    "Object Clipping": false,
+    "Sprint": false,
+    "Super Sprint": true,
+    "Wall Climb": false
+  },
+  "hotkeys": {
+    "Clipping": [],
+    "Fly": [
+      162
+    ],
+    "Full Strafe": [],
+    "Invisibility": [],
+    "Jump Selected": [],
+    "Lock Height": [],
+    "Next Position": [],
+    "No Fog": [],
+    "Object Clipping": [],
+    "Prev Position": [],
+    "Return Pre-Move": [],
+    "Return Temp": [],
+    "Sprint": [],
+    "Super Sprint": [
+      160
+    ],
+    "Teleport Down": [],
+    "Teleport Up": [],
+    "Unload": [],
+    "Wall Climb": []
+  },
+  "hotkeysRequireFocus": true,
+  "numbers": {
+    "calibrateScanA": 30.0,
+    "calibrateScanD": 32.0,
+    "jumpExtraJumps": 1.0,
+    "jumpHeightScale": 1.8200000524520874,
+    "uiOpacity": 0.8899999856948853
+  },
+  "position": {
+    "mapId": 0,
+    "saved": false,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "positionFolders": [
+    "默认",
+    "8-点灯1-照亮青函省-1电池",
+    "8-点灯6-新凯宁城-4充电站",
+    "8-点灯7-照亮科瓦德荒野-1电池",
+    "8-点灯8-点亮巨龙尽头-1电池",
+    "PVP",
+    "永恒",
+    "科瓦德荒野每日摸箱子",
+    "采集-波卓拉-自动"
+  ],
+  "positions": [],
+  "sections": {
+    "FavoritePositions": true,
+    "Log": true,
+    "Toggles": false
+  },
+  "strings": {
+    "calibrateKeyA": "A",
+    "calibrateKeyD": "D"
+  },
+  "teleportDownDistance": 50.0,
+  "teleportUpDistance": 54.0,
+  "toggles": {
+    "Clipping": false,
+    "Fly": false,
+    "Full Strafe": false,
+    "Invisibility": false,
+    "Lock Height": false,
+    "No Fog": false,
+    "Object Clipping": false,
+    "Sprint": false,
+    "Super Sprint": false,
+    "Wall Climb": false,
+    "jumpBoost": false,
+    "overlayLightTheme": false,
+    "windowTopmost": false
+  },
+  "version": 2,
+  "window": {
+    "height": 932.0,
+    "saved": true,
+    "width": 481.0,
+    "x": 340.0,
+    "y": 75.0
+  }
+}

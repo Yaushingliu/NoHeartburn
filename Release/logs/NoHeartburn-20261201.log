@@ -1,0 +1,185 @@
+﻿[2026-12-01 09:35:18.047] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 09:35:18.179] [INFO] 注入器 运行环境：PID=7108，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 09:35:18.179] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 09:35:21.340] [ERROR] [注入器] 错误：坐骑能量助手连接失败：目标进程未运行 [线程 10840]
+    at 0x7ff6412ef6b7
+    at 0x7ff6412a3733
+    at 0x7ff6412c6df9
+    at 0x7ff64127a5e4
+    at 0x7ff641276f9c
+    at 0x7ff6412739e2
+    at 0x7ff64127f52e
+    at 0x7ff64135aa99
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 09:35:26.827] [INFO] [注入器] 信息：已读取本地位置文件，共 795 条记录、9 个分组。
+[2026-12-01 09:36:59.434] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 09:36:59.577] [INFO] 注入器 运行环境：PID=18540，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 09:36:59.577] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 09:38:30.341] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 09:38:30.488] [INFO] 注入器 运行环境：PID=23232，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 09:38:30.488] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 09:38:35.560] [ERROR] [注入器] 错误：坐骑能量助手连接失败：目标进程未运行 [线程 15680]
+    at 0x7ff7acbaf747
+    at 0x7ff7acb637c3
+    at 0x7ff7acb86e89
+    at 0x7ff7acb3a5e4
+    at 0x7ff7acb36f9c
+    at 0x7ff7acb339e2
+    at 0x7ff7acb3f5be
+    at 0x7ff7acc1ab49
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 09:43:21.454] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 09:43:21.598] [INFO] 注入器 运行环境：PID=13012，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 09:43:21.598] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 09:44:43.191] [INFO] [注入器] 信息：已读取本地位置文件，共 795 条记录、9 个分组。
+[2026-12-01 09:45:02.362] [ERROR] [注入器] 错误：坐骑能量助手连接失败：目标进程未运行 [线程 28572]
+    at 0x7ff7acbaf747
+    at 0x7ff7acb637c3
+    at 0x7ff7acb86e89
+    at 0x7ff7acb3a5e4
+    at 0x7ff7acb36f9c
+    at 0x7ff7acb339e2
+    at 0x7ff7acb3f5be
+    at 0x7ff7acc1ab49
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 09:54:35.195] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 09:54:35.345] [INFO] 注入器 运行环境：PID=11132，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 09:54:35.346] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 10:14:08.071] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 10:14:08.072] [INFO] [注入器] 检测到游戏进程 Gw2-64.exe。
+[2026-12-01 10:14:08.247] [INFO] 注入器 运行环境：PID=32440，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 10:14:08.247] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 10:16:13.513] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 10:16:13.514] [INFO] [注入器] 检测到游戏进程 Gw2-64.exe。
+[2026-12-01 10:16:13.686] [INFO] 注入器 运行环境：PID=33120，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 10:16:13.686] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 10:16:53.606] [INFO] [注入器] 开始查找 Gw2-64.exe 并注入 DLL。
+[2026-12-01 10:16:53.623] [INFO] 游戏模块 运行环境：PID=28360，系统 10.0（Build 26300），进程=D:\GW2\GuildWars2\Gw2-64.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.dll
+[2026-12-01 10:16:53.624] [INFO] [游戏] 模块初始化开始
+[2026-12-01 10:16:53.639] [INFO] [注入器] DLL 注入成功。
+[2026-12-01 10:16:53.651] [INFO] [注入器] 信息：坐骑能量助手已连接游戏进程。
+[2026-12-01 10:16:53.682] [INFO] [游戏] 信息：正在初始化 NoHeartburn...
+[2026-12-01 10:16:53.700] [INFO] [注入器] 信息：坐骑能量助手：「坐骑能量」已生效。
+[2026-12-01 10:16:53.738] [INFO] [注入器] 信息：坐骑能量助手：「飞龙耐力」已生效。
+[2026-12-01 10:16:53.744] [INFO] [游戏] 信息：角色指针已就绪，位于 0x7FF7073F5908（值：0x206E966B7C0）
+[2026-12-01 10:16:53.836] [INFO] [游戏] 信息：菜单已就绪，内存功能会在游戏状态可用后自动启用。
+[2026-12-01 10:16:53.836] [INFO] [游戏] 信息：周边扫描已绑定宿主坐标地址（X=0x206F1DBF8F0，Y=0x206F1DBF8F8，Z=0x206F1DBF8F4）。
+[2026-12-01 10:18:13.895] [INFO] [游戏] 信息：已跳转到位置：下水道。
+[2026-12-01 10:18:15.687] [INFO] [游戏] 信息：已跳转到位置：凤凰。
+[2026-12-01 10:18:17.771] [INFO] [游戏] 信息：已跳转到位置：天狗。
+[2026-12-01 10:18:21.193] [INFO] [游戏] 信息：已跳转到位置：树顶。
+[2026-12-01 10:18:46.552] [INFO] [游戏] 信息：已跳转到位置：天空之锤-下点。
+[2026-12-01 10:19:35.300] [INFO] [游戏] 信息：已跳转到位置：天空之锤-上点。
+[2026-12-01 10:20:11.570] [INFO] [注入器] 提示：自动按键已启动
+[2026-12-01 10:22:56.712] [INFO] [注入器] 提示：已停止自动按键
+[2026-12-01 10:23:12.529] [ERROR] [注入器] 游戏进程已退出或 DLL 已卸载。 [线程 28376]
+    at 0x7ff7bcfef817
+    at 0x7ff7bcfa3893
+    at 0x7ff7bcfa7f6b
+    at 0x7ff7bcf7e8d0
+    at CallWindowProcW +0x6a6
+    at IsWindowUnicode +0x20d
+    at 0x7ff7bcf7f60a
+    at 0x7ff7bd05ac19
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 10:23:14.539] [ERROR] [注入器] 游戏进程已退出。 [线程 28376]
+    at 0x7ff7bcfef817
+    at 0x7ff7bcfa3893
+    at 0x7ff7bcfa7dcf
+    at 0x7ff7bcf7e8d0
+    at CallWindowProcW +0x6a6
+    at IsWindowUnicode +0x20d
+    at 0x7ff7bcf7f60a
+    at 0x7ff7bd05ac19
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 10:25:56.024] [INFO] [注入器] 信息：已读取本地位置文件，共 795 条记录、9 个分组。
+[2026-12-01 10:29:52.667] [INFO] [注入器] 信息：设置已保存：位置校准键位（第二个键）= C
+[2026-12-01 10:29:53.888] [INFO] [注入器] 信息：设置已保存：位置校准键位（第二个键）= D
+[2026-12-01 10:30:00.684] [ERROR] [注入器] 错误：坐骑能量助手连接失败：目标进程未运行 [线程 28376]
+    at 0x7ff7bcfef817
+    at 0x7ff7bcfa3893
+    at 0x7ff7bcfc6f59
+    at 0x7ff7bcf7a7ed
+    at 0x7ff7bcf76f9c
+    at 0x7ff7bcf739e2
+    at 0x7ff7bcf7f68e
+    at 0x7ff7bd05ac19
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 10:30:02.092] [ERROR] [注入器] 错误：坐骑能量助手连接失败：目标进程未运行 [线程 28376]
+    at 0x7ff7bcfef817
+    at 0x7ff7bcfa3893
+    at 0x7ff7bcfc6f59
+    at 0x7ff7bcf7a7ed
+    at 0x7ff7bcf76f9c
+    at 0x7ff7bcf739e2
+    at 0x7ff7bcf7f68e
+    at 0x7ff7bd05ac19
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 10:46:02.864] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 10:46:03.013] [INFO] 注入器 运行环境：PID=1736，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-12-01 10:46:03.013] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 11:05:22.017] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-12-01 11:05:22.171] [INFO] 注入器 运行环境：PID=34680，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\protected\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\protected\NoHeartburn.exe
+[2026-12-01 11:05:22.171] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-12-01 11:05:58.025] [INFO] [注入器] 检测到游戏进程 Gw2-64.exe。
+[2026-12-01 11:06:01.024] [INFO] [注入器] 检测到游戏进程 Gw2-64.exe。
+[2026-12-01 11:06:09.593] [INFO] [注入器] 信息：已读取本地位置文件，共 795 条记录、9 个分组。
+[2026-12-01 11:06:19.818] [INFO] [注入器] 信息：坐骑能量助手已连接游戏进程。
+[2026-12-01 11:06:26.387] [INFO] [注入器] 信息：窗口置顶已关闭。
+[2026-12-01 11:06:50.051] [INFO] [注入器] 开始查找 Gw2-64.exe 并注入 DLL。
+[2026-12-01 11:06:52.291] [INFO] 游戏模块 运行环境：PID=4072，系统 10.0（Build 26300），进程=D:\GW2\GuildWars2\Gw2-64.exe，模块=D:\AICODE\NoHeartburn\bin\Release\protected\NoHeartburn.dll
+[2026-12-01 11:06:52.292] [INFO] [游戏] 模块初始化开始
+[2026-12-01 11:06:52.304] [INFO] [注入器] DLL 注入成功。
+[2026-12-01 11:06:52.324] [INFO] [注入器] 信息：坐骑能量助手已连接游戏进程。
+[2026-12-01 11:06:52.376] [INFO] [注入器] 信息：坐骑能量助手：「坐骑能量」已生效。
+[2026-12-01 11:06:52.421] [INFO] [注入器] 信息：坐骑能量助手：「飞龙耐力」已生效。
+[2026-12-01 11:06:52.438] [INFO] [游戏] 信息：正在初始化 NoHeartburn...
+[2026-12-01 11:06:52.517] [INFO] [游戏] 信息：角色指针已就绪，位于 0x7FF7073F5908（值：0x2570CD90880）
+[2026-12-01 11:06:52.623] [INFO] [游戏] 信息：菜单已就绪，内存功能会在游戏状态可用后自动启用。
+[2026-12-01 11:06:52.624] [INFO] [游戏] 信息：周边扫描已绑定宿主坐标地址（X=0x257F8583D60，Y=0x257F8583D68，Z=0x257F8583D64）。
+[2026-12-01 11:07:03.638] [INFO] [游戏] 信息：已跳转到位置：位置 (6)。
+[2026-12-01 11:07:05.512] [INFO] [游戏] 信息：已跳转到位置：位置 (6) (2)。
+[2026-12-01 11:07:06.466] [INFO] [游戏] 信息：已跳转到位置：位置 (3)。
+[2026-12-01 11:07:07.554] [INFO] [游戏] 信息：已跳转到位置：以太之刃避难所-需要突破-手动 (2) (2)。
+[2026-12-01 11:07:08.415] [INFO] [游戏] 信息：已跳转到位置：以太之刃避难所-需要突破-手动 (2)。
+[2026-12-01 11:07:09.077] [INFO] [游戏] 信息：已跳转到位置：位置 (6)。
+[2026-12-01 11:07:09.768] [INFO] [游戏] 信息：已跳转到位置：位置 (2)。
+[2026-12-01 11:07:10.570] [INFO] [游戏] 信息：已跳转到位置：位置 (3)。
+[2026-12-01 11:07:11.600] [INFO] [游戏] 信息：已跳转到位置：位置 (6) (2)。
+[2026-12-01 11:07:12.200] [INFO] [游戏] 信息：已跳转到位置：位置。
+[2026-12-01 11:07:13.055] [INFO] [游戏] 信息：已跳转到位置：位置 (2)。
+[2026-12-01 11:07:13.630] [INFO] [游戏] 信息：已跳转到位置：位置 (6) (2)。
+[2026-12-01 11:07:14.156] [INFO] [游戏] 信息：已跳转到位置：位置 (3)。
+[2026-12-01 11:07:28.169] [INFO] [注入器] 游戏变速模块注入成功。
+[2026-12-01 11:07:34.633] [INFO] [注入器] 游戏变速模块已移除。
+[2026-12-01 11:07:39.134] [INFO] [注入器] 提示：自动按键已启动
+[2026-12-01 11:07:49.186] [INFO] [注入器] 提示：已停止自动按键
+[2026-12-01 11:07:58.058] [ERROR] [注入器] 游戏进程已退出或 DLL 已卸载。 [线程 26208]
+    at 0x7ff75a54f817
+    at 0x7ff75a503893
+    at 0x7ff75a507f6b
+    at 0x7ff75a4de8d0
+    at CallWindowProcW +0x6a6
+    at IsWindowUnicode +0x20d
+    at 0x7ff75a4df60a
+    at 0x7ff75a5bac19
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c
+[2026-12-01 11:08:00.057] [ERROR] [注入器] 游戏进程已退出。 [线程 26208]
+    at 0x7ff75a54f817
+    at 0x7ff75a503893
+    at 0x7ff75a507dcf
+    at 0x7ff75a4de8d0
+    at CallWindowProcW +0x6a6
+    at IsWindowUnicode +0x20d
+    at 0x7ff75a4df60a
+    at 0x7ff75a5bac19
+    at BaseThreadInitThunk +0x17
+    at RtlUserThreadStart +0x2c

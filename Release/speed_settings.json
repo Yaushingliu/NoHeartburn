@@ -1,0 +1,32 @@
+{
+  "factor": 1.0,
+  "gearHotkeys": [
+    {
+      "enabled": true,
+      "keys": []
+    },
+    {
+      "enabled": true,
+      "keys": []
+    },
+    {
+      "enabled": true,
+      "keys": []
+    },
+    {
+      "enabled": true,
+      "keys": []
+    },
+    {
+      "enabled": true,
+      "keys": []
+    }
+  ],
+  "hotkeysEnabled": false,
+  "resetBinding": [
+    17,
+    18,
+    48
+  ],
+  "resetEnabled": true
+}

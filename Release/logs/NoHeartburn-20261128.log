@@ -1,0 +1,47 @@
+﻿[2026-11-28 15:26:52.871] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-11-28 15:26:52.872] [INFO] [注入器] 检测到游戏进程 Gw2-64.exe。
+[2026-11-28 15:26:52.873] [ERROR] [注入器] [游戏变速] 快捷键「启动 G2 · 2.0x」注册失败：组合键可能已被其他程序占用。 [线程 29448]
+    at 0x7ff60c3df6b7
+    at 0x7ff60c393733
+    at 0x7ff60c399421
+    at 0x7ff60c39fa30
+    at 0x7ff60c39afda
+    at 0x7ff60c36e5c8
+    at CallWindowProcW +0x6a6
+    at GetFocus +0x1e3c
+    at User32InitializeImmEntryTable +0x180e
+    at KiUserCallbackDispatcher +0x24
+    at NtUserCreateWindowEx +0x14
+    at CreateWindowExW +0x6ea
+    at CreateWindowExW +0x277
+    at CreateWindowExW +0x82
+    at 0x7ff60c36f0f6
+    at 0x7ff60c44aa99
+[2026-11-28 15:26:52.882] [ERROR] [注入器] [游戏变速] 快捷键「复位至1x」注册失败：组合键可能已被其他程序占用。 [线程 29448]
+    at 0x7ff60c3df6b7
+    at 0x7ff60c393733
+    at 0x7ff60c399421
+    at 0x7ff60c39fb56
+    at 0x7ff60c39afda
+    at 0x7ff60c36e5c8
+    at CallWindowProcW +0x6a6
+    at GetFocus +0x1e3c
+    at User32InitializeImmEntryTable +0x180e
+    at KiUserCallbackDispatcher +0x24
+    at NtUserCreateWindowEx +0x14
+    at CreateWindowExW +0x6ea
+    at CreateWindowExW +0x277
+    at CreateWindowExW +0x82
+    at 0x7ff60c36f0f6
+    at 0x7ff60c44aa99
+[2026-11-28 15:26:53.053] [INFO] 注入器 运行环境：PID=29476，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-11-28 15:26:53.053] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-11-28 15:26:56.035] [INFO] [注入器] 信息：已读取本地位置文件，共 795 条记录、9 个分组。
+[2026-11-28 15:26:59.422] [INFO] [注入器] 信息：坐骑能量助手已连接游戏进程。
+[2026-11-28 15:32:07.336] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-11-28 15:32:07.481] [INFO] 注入器 运行环境：PID=10488，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-11-28 15:32:07.481] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-11-28 15:32:10.623] [INFO] [注入器] 启动器已就绪，等待操作。
+[2026-11-28 15:32:10.778] [INFO] 注入器 运行环境：PID=8492，系统 10.0（Build 26300），进程=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe，模块=D:\AICODE\NoHeartburn\bin\Release\NoHeartburn.exe
+[2026-11-28 15:32:10.780] [INFO] [注入器] 注入器启动，版本 v5.1
+[2026-11-28 15:32:24.312] [INFO] [注入器] 信息：已读取本地位置文件，共 795 条记录、9 个分组。

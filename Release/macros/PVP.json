@@ -1,0 +1,178 @@
+{
+  "events": [
+    {
+      "delay": 50,
+      "enabled": true,
+      "text": "",
+      "type": "key_tap",
+      "vk": 49
+    },
+    {
+      "delay": 500,
+      "enabled": true,
+      "text": "",
+      "type": "key_tap",
+      "vk": 50
+    },
+    {
+      "delay": 1500,
+      "enabled": true,
+      "text": "",
+      "type": "key_tap",
+      "vk": 51
+    },
+    {
+      "delay": 1500,
+      "enabled": true,
+      "text": "",
+      "type": "key_tap",
+      "vk": 52
+    },
+    {
+      "delay": 2300,
+      "enabled": true,
+      "text": "",
+      "type": "key_tap",
+      "vk": 53
+    }
+  ],
+  "name": "PVP",
+  "settings": {
+    "background": true,
+    "concurrent": true,
+    "mode": "toggle",
+    "requireProcess": true,
+    "slots": [
+      {
+        "enabled": true,
+        "index": 0,
+        "intervalMs": 50,
+        "vk": 49
+      },
+      {
+        "enabled": true,
+        "index": 1,
+        "intervalMs": 500,
+        "vk": 50
+      },
+      {
+        "enabled": true,
+        "index": 2,
+        "intervalMs": 1500,
+        "vk": 51
+      },
+      {
+        "enabled": true,
+        "index": 3,
+        "intervalMs": 1500,
+        "vk": 52
+      },
+      {
+        "enabled": true,
+        "index": 4,
+        "intervalMs": 2300,
+        "vk": 53
+      },
+      {
+        "enabled": false,
+        "index": 5,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 6,
+        "intervalMs": 0,
+        "vk": 49
+      },
+      {
+        "enabled": false,
+        "index": 7,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 8,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 9,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 10,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 11,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 12,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 13,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 14,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 15,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 16,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 17,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 18,
+        "intervalMs": 0,
+        "vk": 0
+      },
+      {
+        "enabled": false,
+        "index": 19,
+        "intervalMs": 0,
+        "vk": 0
+      }
+    ],
+    "stopKeys": [
+      123
+    ],
+    "targetProcess": "Gw2-64.exe",
+    "triggerKeys": [
+      18,
+      164,
+      49
+    ]
+  },
+  "version": 2
+}
